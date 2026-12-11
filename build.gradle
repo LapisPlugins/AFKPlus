@@ -49,7 +49,7 @@ repositories {
 dependencies {
     implementation 'net.lapismc:LapisCore:1.13.17'
     implementation 'org.ocpsoft.prettytime:prettytime:5.0.9.Final'
-    compileOnly 'io.papermc.paper:paper-api:26.3.build.+'
+    compileOnly 'io.papermc.paper:paper-api:26.4.build.+'
     compileOnly('net.essentialsx:EssentialsX:2.21.2') {
         //This exclusion is so we can use the paper api without class collisions
         exclude group: "org.spigotmc", module: "spigot-api"
