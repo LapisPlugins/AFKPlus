@@ -71,6 +71,7 @@ public class AFKPlusListeners implements Listener {
         if (session == null) {
             if (player.isAFK())
                 player.forceStopAFK();
+            player.interact();
         } else {
             session.processReconnect(player);
         }

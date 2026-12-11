@@ -70,6 +70,8 @@ public class AFKSession {
             //Therefore we ignore the users session and reset them
             if (p.isAFK())
                 p.forceStopAFK();
+            //We need to make the player interact, this stops them from being set as AFK immidiatly
+            p.interact();
             //return so that the session logic is skipped
             return;
         }

@@ -193,3 +193,5 @@
   - "Updated to latest LapisCore and Paper"
 3.5.6:
   - "Fixed NPE when attempting to restore session"
+3.5.7:
+  - "Fixed bug with sessions that made players AFK when they joined"
